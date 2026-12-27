@@ -1,0 +1,43 @@
+---
+title: ברוך הבא לFRCSoftware.org
+description: המדריך המקיף ללימוד תכנות בFRC
+template: splash
+hero:
+    tagline: המדריך המקיף ללימוד תכנות בFRC
+    image:
+        html: '<img src="/favicon.svg" alt="FRCSoftware.org logo" />'
+    actions:
+        - text: התחל ללמוד
+          link: /learning-course/
+---
+
+import HomeCard from '../../../components/HomeCard.astro';
+
+<div class="home-cards-grid">
+
+    <HomeCard
+        title="המדריך למורה"
+        href="/educators-guide/introduction"
+        icon="book"
+        description=" מדריך למורה שמתמש בFRCSoftware קורס לימוד"
+    />
+    <HomeCard
+        title="תלמד Commands V3"
+        href="/learning-course/stage1/stage1b/stage-overview"
+        icon="check"
+        description="יש לך ניסיון בקוד רובוט ? תלמד  Commands v3 עם חלק 1B."
+    />
+    <HomeCard
+        title="מקורות"
+        href="/resources/overview"
+        icon="folder"
+        description="קבוצה של דוגמאות , דקומנטאציות , מבואים לחומרה ועוד!"
+    />
+    <HomeCard
+        title="תתמוך בפרוייקט"
+        description="תעזור לפתח את הפרוייקט! מדריך כיצד לתרום ל-FRCSoftware."
+        icon="sourcebranch"
+        href="/contribution/"
+    />
+
+</div>
