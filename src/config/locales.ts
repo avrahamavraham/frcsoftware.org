@@ -3,6 +3,7 @@
 type LocaleConfig = {
     label: string;
     lang: string;
+    dir?: 'ltr' | 'rtl';
 };
 
 /** BCP-47 tag of the content that lives at unprefixed URLs. */
@@ -15,6 +16,7 @@ export const defaultLang = 'en';
 const configuredLocales: Record<string, LocaleConfig> = {
     root: { label: 'English', lang: defaultLang },
     'zh-cn': { label: '简体中文', lang: 'zh-CN' },
+    he: { label: 'עברית', lang: 'he', dir: 'rtl' },
 };
 
 export const langByLocaleDir: Record<string, string> = Object.fromEntries(
